@@ -2,6 +2,12 @@
 
 This is a sample version based on a system I worked on during my internship at a company. It follows similar functionality and layout. Due to confidentiality purpose, this separate sample version was created, using made-up data.
 
+## Languages
+- ASP.NET Web Forms
+- C#
+- SQL Server (T-SQL)
+- HTML, CSS and a little JavaScript
+  
 ## Features
 - Login with hashed passwords
 - Dashboard
